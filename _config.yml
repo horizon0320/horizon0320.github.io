@@ -149,11 +149,9 @@ analytics:
   google:
     tracking_id          :
 
-# ClustrMaps visitor globe
-clustrmaps_id            :           # Optional: paste the `d=` site ID to use the built-in ClustrMaps script
-clustrmaps_script_src    :           # Optional: paste the ClustrMaps script src URL or the full JavaScript embed snippet from ClustrMaps
-clustrmaps_image_src     :           # Optional: paste the ClustrMaps image src URL or the full plain image embed snippet from ClustrMaps
-clustrmaps_map_url       :           # Optional: override the ClustrMaps map page URL used for the footer fallback link
+# MapMyVisitors visitor map
+mapmyvisitors_id         : "d2DqFxvfT4KSXLHNHZo70s26ESQFWNC3V0McjGj3m4k"
+mapmyvisitors_map_url    : "https://mapmyvisitors.com/web/1c9rw"
 
 # Reading Files
 include:
