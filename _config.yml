@@ -25,6 +25,7 @@ author:
   employer         : "UCAS"
   url              : "https://openreview.net/profile?id=~Ruize_Hui1"   # 你的 OpenReview
   email            : "huiruize24@mails.ucas.ac.cn"
+  cv               : "/files/CV-Ruize-Hui.pdf"
 
   # Academic websites（没有就留空，避免显示错误链接）
   academia         :
